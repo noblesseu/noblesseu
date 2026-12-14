@@ -5,7 +5,9 @@ I'm passionate about bridging the gap between biomedical research and data-drive
 🔬 What I'm Up To
 
 📊 Learning: Advanced data science techniques and their applications in biomedicine
+
 🧠 Exploring: Machine learning models for medical data analysis
+
 🔍 Building: Projects that combine biological insights with computational power
 
 ## 🌟 A Unique Perspective: 
@@ -14,7 +16,9 @@ I experience the world through synesthesia, where numbers have colors (twos are 
 ## 🤝 Let's Connect
 
 📧 Email: ushindinoblesse100@gmail.com
+
 💬 Pronouns: he/him
+
 🎯 Open to: Collaborations in biomedical data science, research opportunities, and innovative projects
 
 
